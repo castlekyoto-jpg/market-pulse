@@ -1,7 +1,7 @@
 {
   "version": 2,
   "latest": "morning",
-  "updated_at": "2027-01-01T03:35:10+09:00",
+  "updated_at": "2027-01-01T11:35:51+09:00",
   "strategy": "EMA20/50 + MACD + RSI14 + 5期間騰落。次の確定足の方向で検証（デモ分析）。",
   "low_price_limit_jpy": 500.0,
   "monitor_count": 264,
@@ -9,50 +9,50 @@
     "periods": {
       "7": {
         "days": 7,
-        "hit": 356,
+        "hit": 359,
         "miss": 262,
-        "checked": 618,
-        "pending": 335,
+        "checked": 621,
+        "pending": 332,
         "excluded": 27,
-        "accuracy_pct": 57.6
+        "accuracy_pct": 57.8
       },
       "30": {
         "days": 30,
-        "hit": 1607,
+        "hit": 1610,
         "miss": 1807,
-        "checked": 3414,
-        "pending": 335,
+        "checked": 3417,
+        "pending": 332,
         "excluded": 197,
         "accuracy_pct": 47.1
       },
       "90": {
         "days": 90,
-        "hit": 4331,
+        "hit": 4334,
         "miss": 5348,
-        "checked": 9679,
-        "pending": 335,
+        "checked": 9682,
+        "pending": 332,
         "excluded": 533,
-        "accuracy_pct": 44.7
+        "accuracy_pct": 44.8
       }
     },
     "by_category": {
       "GOLD": {
         "days": 30,
-        "hit": 8,
+        "hit": 9,
         "miss": 14,
-        "checked": 22,
-        "pending": 1,
+        "checked": 23,
+        "pending": 0,
         "excluded": 0,
-        "accuracy_pct": 36.4
+        "accuracy_pct": 39.1
       },
       "FX": {
         "days": 30,
-        "hit": 13,
+        "hit": 15,
         "miss": 18,
-        "checked": 31,
-        "pending": 2,
+        "checked": 33,
+        "pending": 0,
         "excluded": 1,
-        "accuracy_pct": 41.9
+        "accuracy_pct": 45.5
       },
       "日本株": {
         "days": 30,
@@ -77,10 +77,10 @@
       {
         "date": "2027-01-01",
         "forecasts": 169,
-        "hit": 0,
+        "hit": 3,
         "miss": 0,
-        "pending": 169,
-        "accuracy_pct": null
+        "pending": 166,
+        "accuracy_pct": 100.0
       },
       {
         "date": "2026-12-31",
@@ -7909,72 +7909,14 @@
     },
     "morning": {
       "session": "morning",
-      "generated_at": "2027-01-01T03:35:10+09:00",
+      "generated_at": "2027-01-01T11:35:51+09:00",
       "timezone": "Asia/Tokyo",
       "symbols_checked": 267,
-      "count": 267,
-      "failed": [],
+      "count": 266,
+      "failed": [
+        "3825.T"
+      ],
       "items": [
-        {
-          "ticker": "USDJPY=X",
-          "code": "USDJPY=X",
-          "name": "米ドル／円",
-          "category": "FX",
-          "currency": "円",
-          "timeframe": "1時間足",
-          "price": 162.817,
-          "raw_price": 162.81700134,
-          "bar_key": "2027-01-01T02:00+09:00",
-          "previous_change_pct": -0.03,
-          "signal": "BUY",
-          "score": 5,
-          "rsi": 68.2,
-          "atr_pct": 0.08,
-          "stop": 162.631,
-          "target": 163.128,
-          "volume_ratio": null,
-          "average_turnover": null,
-          "price_at": "2027-01-01 02:00",
-          "reasons": [
-            "価格が20期間移動平均より上",
-            "20期間線が50期間線より上",
-            "MACDが上向き",
-            "RSIが上昇優勢",
-            "直近5期間で上昇"
-          ],
-          "warnings": []
-        },
-        {
-          "ticker": "GC=F",
-          "code": "GC=F",
-          "name": "GOLD / COMEX金先物（参考）",
-          "category": "GOLD",
-          "currency": "USD",
-          "timeframe": "1時間足",
-          "price": 3587.9,
-          "raw_price": 3587.89990234,
-          "bar_key": "2027-01-01T02:00+09:00",
-          "previous_change_pct": -0.05,
-          "signal": "BUY",
-          "score": 5,
-          "rsi": 57.9,
-          "atr_pct": 0.45,
-          "stop": 3563.443,
-          "target": 3628.662,
-          "volume_ratio": null,
-          "average_turnover": null,
-          "price_at": "2027-01-01 02:00",
-          "reasons": [
-            "価格が20期間移動平均より上",
-            "20期間線が50期間線より上",
-            "MACDが上向き",
-            "RSIが上昇優勢",
-            "直近5期間で上昇"
-          ],
-          "warnings": [
-            "COMEX金先物の参考価格です。XAUUSD現物・XM GOLDとは異なります。"
-          ]
-        },
         {
           "ticker": "1783.T",
           "code": "1783",
@@ -9994,6 +9936,37 @@
           "warnings": []
         },
         {
+          "ticker": "GC=F",
+          "code": "GC=F",
+          "name": "GOLD / COMEX金先物（参考）",
+          "category": "GOLD",
+          "currency": "USD",
+          "timeframe": "1時間足",
+          "price": 3588.9,
+          "raw_price": 3588.89990234,
+          "bar_key": "2027-01-01T06:00+09:00",
+          "previous_change_pct": 0.15,
+          "signal": "BUY",
+          "score": 3,
+          "rsi": 57.6,
+          "atr_pct": 0.41,
+          "stop": 3566.767,
+          "target": 3625.789,
+          "volume_ratio": null,
+          "average_turnover": null,
+          "price_at": "2027-01-01 06:00",
+          "reasons": [
+            "価格が20期間移動平均より上",
+            "20期間線が50期間線より上",
+            "MACDが上向き",
+            "RSIが上昇優勢",
+            "直近5期間で下落"
+          ],
+          "warnings": [
+            "COMEX金先物の参考価格です。XAUUSD現物・XM GOLDとは異なります。"
+          ]
+        },
+        {
           "ticker": "1491.T",
           "code": "1491",
           "name": "中外鉱業",
@@ -10221,35 +10194,6 @@
             "20期間線が50期間線より上",
             "MACDが上向き",
             "RSIが買われ過ぎ圏",
-            "直近5期間で上昇"
-          ],
-          "warnings": []
-        },
-        {
-          "ticker": "3825.T",
-          "code": "3825",
-          "name": "リミックスポイント",
-          "category": "低位株",
-          "currency": "円",
-          "timeframe": "日足",
-          "price": 195.0,
-          "raw_price": 195.0,
-          "bar_key": "2026-12-30",
-          "previous_change_pct": -1.52,
-          "signal": "BUY",
-          "score": 3,
-          "rsi": 56.5,
-          "atr_pct": 4.31,
-          "stop": 182.38,
-          "target": 216.03,
-          "volume_ratio": 0.44,
-          "average_turnover": 179638275,
-          "price_at": "2026-12-30",
-          "reasons": [
-            "価格が20期間移動平均より上",
-            "20期間線が50期間線より下",
-            "MACDが上向き",
-            "RSIが上昇優勢",
             "直近5期間で上昇"
           ],
           "warnings": []
@@ -12506,6 +12450,34 @@
           "warnings": [
             "売買代金が少なく、流動性に注意"
           ]
+        },
+        {
+          "ticker": "USDJPY=X",
+          "code": "USDJPY=X",
+          "name": "米ドル／円",
+          "category": "FX",
+          "currency": "円",
+          "timeframe": "1時間足",
+          "price": 162.75,
+          "raw_price": 162.75,
+          "bar_key": "2027-01-01T07:00+09:00",
+          "previous_change_pct": -0.12,
+          "signal": "WAIT",
+          "score": 2,
+          "rsi": 54.9,
+          "atr_pct": 0.07,
+          "stop": null,
+          "target": null,
+          "volume_ratio": null,
+          "average_turnover": null,
+          "price_at": "2027-01-01 07:00",
+          "reasons": [
+            "価格が20期間移動平均より上",
+            "20期間線が50期間線より上",
+            "MACDが上向き",
+            "直近5期間で下落"
+          ],
+          "warnings": []
         },
         {
           "ticker": "2315.T",
@@ -15020,6 +14992,35 @@
           "warnings": []
         },
         {
+          "ticker": "EURJPY=X",
+          "code": "EURJPY=X",
+          "name": "ユーロ／円",
+          "category": "FX",
+          "currency": "円",
+          "timeframe": "1時間足",
+          "price": 171.545,
+          "raw_price": 171.54499817,
+          "bar_key": "2027-01-01T09:00+09:00",
+          "previous_change_pct": -0.01,
+          "signal": "SELL",
+          "score": -5,
+          "rsi": 32.4,
+          "atr_pct": 0.11,
+          "stop": 171.822,
+          "target": 171.084,
+          "volume_ratio": null,
+          "average_turnover": null,
+          "price_at": "2027-01-01 09:00",
+          "reasons": [
+            "価格が20期間移動平均より下",
+            "20期間線が50期間線より下",
+            "MACDが下向き",
+            "RSIが弱気圏",
+            "直近5期間で下落"
+          ],
+          "warnings": []
+        },
+        {
           "ticker": "4598.T",
           "code": "4598",
           "name": "Ｄｅｌｔａ－Ｆｌｙ　Ｐｈａｒｍａ",
@@ -15309,35 +15310,6 @@
             "価格が20期間移動平均より下",
             "20期間線が50期間線より下",
             "MACDが下向き",
-            "直近5期間で下落"
-          ],
-          "warnings": []
-        },
-        {
-          "ticker": "EURJPY=X",
-          "code": "EURJPY=X",
-          "name": "ユーロ／円",
-          "category": "FX",
-          "currency": "円",
-          "timeframe": "1時間足",
-          "price": 171.774,
-          "raw_price": 171.77400208,
-          "bar_key": "2027-01-01T02:00+09:00",
-          "previous_change_pct": -0.08,
-          "signal": "SELL",
-          "score": -3,
-          "rsi": 37.2,
-          "atr_pct": 0.13,
-          "stop": 172.109,
-          "target": 171.216,
-          "volume_ratio": null,
-          "average_turnover": null,
-          "price_at": "2027-01-01 02:00",
-          "reasons": [
-            "価格が20期間移動平均より下",
-            "20期間線が50期間線より下",
-            "MACDが上向き",
-            "RSIが弱気圏",
             "直近5期間で下落"
           ],
           "warnings": []
@@ -15654,10 +15626,10 @@
       "entry_price": 162.81700134,
       "currency": "円",
       "base_candle": "2027-01-01T02:00+09:00",
-      "status": "PENDING",
-      "exit_price": null,
-      "exit_candle": null,
-      "change_pct": null
+      "status": "HIT",
+      "exit_price": 162.895996,
+      "exit_candle": "2027-01-01T03:00+09:00",
+      "change_pct": 0.049
     },
     {
       "id": "2027-01-01|morning|GC=F",
@@ -15673,10 +15645,10 @@
       "entry_price": 3587.89990234,
       "currency": "USD",
       "base_candle": "2027-01-01T02:00+09:00",
-      "status": "PENDING",
-      "exit_price": null,
-      "exit_candle": null,
-      "change_pct": null
+      "status": "HIT",
+      "exit_price": 3589.399902,
+      "exit_candle": "2027-01-01T03:00+09:00",
+      "change_pct": 0.042
     },
     {
       "id": "2027-01-01|morning|EURJPY=X",
@@ -15692,10 +15664,10 @@
       "entry_price": 171.77400208,
       "currency": "円",
       "base_candle": "2027-01-01T02:00+09:00",
-      "status": "PENDING",
-      "exit_price": null,
-      "exit_candle": null,
-      "change_pct": null
+      "status": "HIT",
+      "exit_price": 171.753998,
+      "exit_candle": "2027-01-01T03:00+09:00",
+      "change_pct": -0.012
     },
     {
       "id": "2027-01-01|morning|9984.T",
